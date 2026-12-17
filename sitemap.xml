@@ -3,15 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T14:24:41+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:18+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T14:24:41+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:18+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T14:24:41+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:18+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/vseebox_v6_plus_android_streaming_box.html</loc>
@@ -75,6 +75,14 @@
     <image:image>
       <image:loc>https://deals.sengkunidev.web.id/images/hitbox_arc200s_110v_mini_portable_stick_welder_2.jpg</image:loc>
       <image:title>HITBOX 110V Mini Stick Welder Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/sm7b_cardioid_dynamic_podcast_microphone.html</loc>
+    <lastmod>2026-12-17T15:04:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/sm7b_cardioid_dynamic_podcast_microphone.jpg</image:loc>
+      <image:title>SM7B Cardioid Dynamic Microphone Buyer&#x27;s Guide Before You Buy</image:title>
     </image:image>
   </url>
   <url>
