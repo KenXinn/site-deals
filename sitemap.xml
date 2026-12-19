@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-19T02:24:53+00:00</lastmod>
+    <lastmod>2026-12-19T14:27:52+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-19T02:24:53+00:00</lastmod>
+    <lastmod>2026-12-19T14:27:52+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-19T02:24:53+00:00</lastmod>
+    <lastmod>2026-12-19T14:27:52+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/sennheiser_e904_drum_instrument_microphone.html</loc>
+    <lastmod>2026-12-19T11:05:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/sennheiser_e904_drum_instrument_microphone.jpg</image:loc>
+      <image:title>Sennheiser e904 Drum Microphone: Strong Value at This Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/2024_tesla_model_3_y_carbon_fiber_body.html</loc>
+    <lastmod>2026-12-19T04:46:26+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/2024_tesla_model_3_y_carbon_fiber_body.jpg</image:loc>
+      <image:title>2024 Tesla Model 3 Carbon Fibre Body Buyer’s Guide</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/pwg_1_handheld_wireless_plastic_welding_machine.html</loc>
