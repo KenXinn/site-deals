@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-21T02:25:03+00:00</lastmod>
+    <lastmod>2026-12-21T14:24:49+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-21T02:25:03+00:00</lastmod>
+    <lastmod>2026-12-21T14:24:49+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-21T02:25:03+00:00</lastmod>
+    <lastmod>2026-12-21T14:24:49+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/zongshen_cqr_250cc_air_cooled_engine_65_5mm.html</loc>
+    <lastmod>2026-12-21T13:12:14+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/zongshen_cqr_250cc_air_cooled_engine_65_5mm.jpg</image:loc>
+      <image:title>Zongshen CQR 250cc Air-Cooled Engine — Design and Key Details</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/plunger_matching_part_4088593_fuel_pump_plunger.html</loc>
+    <lastmod>2026-12-21T11:05:04+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/plunger_matching_part_4088593_fuel_pump_plunger.jpg</image:loc>
+      <image:title>Fuel Pump Plunger Assembly 4088593 — Design and Fitment Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/smart_glasses_elastic_ear_grips.html</loc>
@@ -187,6 +203,30 @@
     <image:image>
       <image:loc>https://deals.sengkunidev.web.id/images/hitbox_arc200s_110v_mini_portable_stick_welder_2.jpg</image:loc>
       <image:title>HITBOX 110V Mini Stick Welder Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/ztz_26_inch_quick_release_mtb_wheelset.html</loc>
+    <lastmod>2026-12-21T09:12:06+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/ztz_26_inch_quick_release_mtb_wheelset.jpg</image:loc>
+      <image:title>Looking for a 26-Inch MTB Wheelset? Check Out This ZTZ Upgrade</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/shure_nxn8_s_dynamic_supercardioid_vocal.html</loc>
+    <lastmod>2026-12-21T07:07:04+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/shure_nxn8_s_dynamic_supercardioid_vocal.jpg</image:loc>
+      <image:title>SHURE NXN8/S Vocal Microphone Buyer&#x27;s Guide Before You Buy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/maono_pd200x_xlr_usb_dynamic_microphone_for_pc_rgb_shorts.html</loc>
+    <lastmod>2026-12-21T05:02:18+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/maono_pd200x_xlr_usb_dynamic_microphone_for_pc_rgb_shorts.jpg</image:loc>
+      <image:title>MAONO PD200X XLR/USB Dynamic Microphone — Design and Features Explained #Shorts</image:title>
     </image:image>
   </url>
   <url>
