@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-25T02:24:44+00:00</lastmod>
+    <lastmod>2026-12-25T14:24:43+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-25T02:24:44+00:00</lastmod>
+    <lastmod>2026-12-25T14:24:43+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-25T02:24:44+00:00</lastmod>
+    <lastmod>2026-12-25T14:24:43+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/hard_carrying_case_for_meta_quest.html</loc>
+    <lastmod>2026-12-25T13:01:24+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/hard_carrying_case_for_meta_quest.jpg</image:loc>
+      <image:title>Hard Carrying Case for Meta Quest — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/depusheng_uhf_wireless_karaoke_microphone.html</loc>
+    <lastmod>2026-12-25T10:57:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/depusheng_uhf_wireless_karaoke_microphone.jpg</image:loc>
+      <image:title>Depusheng UHF Wireless Karaoke Microphone — Is It Actually Worth It?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/znp_portable_ai_translator_device.html</loc>
@@ -315,6 +331,30 @@
     <image:image>
       <image:loc>https://deals.sengkunidev.web.id/images/hitbox_arc200s_110v_mini_portable_stick_welder_2.jpg</image:loc>
       <image:title>HITBOX 110V Mini Stick Welder Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/portable_ai_voice_translator_device.html</loc>
+    <lastmod>2026-12-25T09:08:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/portable_ai_voice_translator_device.jpg</image:loc>
+      <image:title>Looking for a Portable AI Voice Translator? Compare This Smart Device</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/aluminum_alloy_engine_coolant_hose_connector.html</loc>
+    <lastmod>2026-12-25T06:52:13+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/aluminum_alloy_engine_coolant_hose_connector.jpg</image:loc>
+      <image:title>Aluminium Engine Coolant Hose Connector Buyer’s Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/we2usat_k3_pro_smart_android_tv_box_6k.html</loc>
+    <lastmod>2026-12-25T03:14:50+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/we2usat_k3_pro_smart_android_tv_box_6k.jpg</image:loc>
+      <image:title>We2USat K3 PRO Smart Android TV Box Buyer&#x27;s Guide</image:title>
     </image:image>
   </url>
   <url>
