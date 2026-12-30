@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Sengkuni Daily Finds</title>
     <link>https://deals.sengkunidev.web.id/</link>
+    <atom:link href="https://deals.sengkunidev.web.id/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated everyday finds, smart lifestyle picks, and concise video buyer guides.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 30 Dec 2026 16:32:13 GMT</lastBuildDate>
