@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-30T18:34:09+00:00</lastmod>
+    <lastmod>2026-12-31T02:25:04+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-30T18:34:09+00:00</lastmod>
+    <lastmod>2026-12-31T02:25:04+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-30T18:34:09+00:00</lastmod>
+    <lastmod>2026-12-31T02:25:04+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/304_stainless_steel_rear_muffler_60mm_in_89mm_out.html</loc>
+    <lastmod>2026-12-30T22:48:48+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/304_stainless_steel_rear_muffler_60mm_in_89mm_out.jpg</image:loc>
+      <image:title>304 Stainless Steel Rear Muffler Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/celer_talk_lt_60pro_ai_translator.html</loc>
+    <lastmod>2026-12-30T20:57:41+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/celer_talk_lt_60pro_ai_translator.jpg</image:loc>
+      <image:title>Celer Talk LT-60Pro AI Translator — Design, Features and Hands-On Breakdown</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/100_wool_scarf_men_women_thick_warm_tassel.html</loc>
