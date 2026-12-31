@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T02:25:04+00:00</lastmod>
+    <lastmod>2026-12-31T14:24:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T02:25:04+00:00</lastmod>
+    <lastmod>2026-12-31T14:24:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T02:25:04+00:00</lastmod>
+    <lastmod>2026-12-31T14:24:56+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/q19_smart_tv_box_android_16_allwinner_h618.html</loc>
+    <lastmod>2026-12-31T13:15:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/q19_smart_tv_box_android_16_allwinner_h618.jpg</image:loc>
+      <image:title>Q19 Android TV Box — Design, Build and Key Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/550g_thrust_turbo_air_blower_18v_battery_shorts.html</loc>
+    <lastmod>2026-12-31T12:50:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/550g_thrust_turbo_air_blower_18v_battery_shorts.jpg</image:loc>
+      <image:title>Before You Buy a 550g Turbo Air Blower: 18V Buyer’s Guide #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/304_stainless_steel_rear_muffler_60mm_in_89mm_out.html</loc>
