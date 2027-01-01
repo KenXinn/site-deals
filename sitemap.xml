@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T14:24:56+00:00</lastmod>
+    <lastmod>2027-01-01T02:24:49+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T14:24:56+00:00</lastmod>
+    <lastmod>2027-01-01T02:24:49+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T14:24:56+00:00</lastmod>
+    <lastmod>2027-01-01T02:24:49+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/carbon_gravel_frameset_with_flat_mounts_shorts.html</loc>
+    <lastmod>2027-01-01T00:57:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/carbon_gravel_frameset_with_flat_mounts_shorts.jpg</image:loc>
+      <image:title>Carbon Gravel Frameset Buyer’s Guide: Key Specs Before You Buy #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/under_blanket_bed_cooling_fan.html</loc>
+    <lastmod>2026-12-31T19:20:45+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/under_blanket_bed_cooling_fan.jpg</image:loc>
+      <image:title>Sleep Cooler with an Under-Blanket Bed Cooling Fan</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/q19_smart_tv_box_android_16_allwinner_h618.html</loc>
