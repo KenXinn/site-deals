@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T02:24:49+00:00</lastmod>
+    <lastmod>2027-01-01T14:24:38+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T02:24:49+00:00</lastmod>
+    <lastmod>2027-01-01T14:24:38+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T02:24:49+00:00</lastmod>
+    <lastmod>2027-01-01T14:24:38+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/hzxvogen_3_in_1_mig_tig_mma_semi_automatic.html</loc>
+    <lastmod>2027-01-01T13:06:40+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/hzxvogen_3_in_1_mig_tig_mma_semi_automatic.jpg</image:loc>
+      <image:title>HZXVOGEN 3-in-1 MIG TIG MMA Welder at a Low Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/990000rpm_powerful_turbo_fan_blower_jet_380g_wind.html</loc>
+    <lastmod>2027-01-01T08:52:23+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/990000rpm_powerful_turbo_fan_blower_jet_380g_wind.jpg</image:loc>
+      <image:title>Clear Dust Easily with the 990000RPM Turbo Fan Blower Jet</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/carbon_gravel_frameset_with_flat_mounts_shorts.html</loc>
