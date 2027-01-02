@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-02T02:25:34+00:00</lastmod>
+    <lastmod>2027-01-02T14:25:32+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-02T02:25:34+00:00</lastmod>
+    <lastmod>2027-01-02T14:25:32+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-02T02:25:34+00:00</lastmod>
+    <lastmod>2027-01-02T14:25:32+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/mma_250_110v_us_mini_welding.html</loc>
+    <lastmod>2027-01-02T11:12:38+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/mma_250_110v_us_mini_welding.jpg</image:loc>
+      <image:title>110V Mini MMA Welding Machine — Design, Build and Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/hyundai_g4fa_1_4l_aluminium_engine_block.html</loc>
+    <lastmod>2027-01-02T05:07:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/hyundai_g4fa_1_4l_aluminium_engine_block.jpg</image:loc>
+      <image:title>Hyundai G4FA 1.4-Litre Aluminium Engine Block — Design and Fitment Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/hitbox_hbm200_semi_automatic_non_gas_mig_welding.html</loc>
