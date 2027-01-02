@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deals.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T14:24:38+00:00</lastmod>
+    <lastmod>2027-01-02T02:25:34+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T14:24:38+00:00</lastmod>
+    <lastmod>2027-01-02T02:25:34+00:00</lastmod>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T14:24:38+00:00</lastmod>
+    <lastmod>2027-01-02T02:25:34+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/hitbox_hbm200_semi_automatic_non_gas_mig_welding.html</loc>
+    <lastmod>2027-01-02T01:06:32+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/hitbox_hbm200_semi_automatic_non_gas_mig_welding.jpg</image:loc>
+      <image:title>HITBOX HBM200 Non-Gas MIG Welder — Design and Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://deals.sengkunidev.web.id/p/8v_pistol_grip_electric_screwdriver_set.html</loc>
+    <lastmod>2027-01-01T20:52:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://deals.sengkunidev.web.id/images/8v_pistol_grip_electric_screwdriver_set.jpg</image:loc>
+      <image:title>8V Cordless Electric Screwdriver Set: Strong Value for DIY Repairs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://deals.sengkunidev.web.id/p/hzxvogen_3_in_1_mig_tig_mma_semi_automatic.html</loc>
